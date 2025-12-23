@@ -1,0 +1,17 @@
+{
+  "name": "nv-loadtest-frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "serve": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^6.0.2",
+    "axios": "^1.4.0",
+    "vue": "^3.5.25"
+  },
+  "devDependencies": {
+    "vite": "^7.2.6"
+  }
+}
